@@ -15,33 +15,6 @@ I work across the entire development lifecycle — from designing intuitive inte
 
 I enjoy solving complex problems, building maintainable systems, and turning ideas into software people can actually use.
 
-```typescript
-const ashraf = {
-  role: "Full-Stack Developer",
-  experience: "3 years",
-  education: "B.Sc. Information Technology",
-  location: "Saudi Arabia",
-
-  coreStack: {
-    frontend: ["React", "Next.js", "TypeScript"],
-    backend: ["Node.js", "Express.js"],
-    database: ["PostgreSQL", "MongoDB", "MySQL"],
-    infrastructure: ["Docker", "Linux", "Cloudflare"]
-  },
-
-  interests: [
-    "SaaS Architecture",
-    "System Design",
-    "Real-Time Applications",
-    "Open Source"
-  ],
-
-  mindset: "Build things that matter."
-};
-```
-
-<br/>
-
 <!-- TECH STACK -->
 
 ## 02 / Technologies & tools
