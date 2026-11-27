@@ -53,18 +53,6 @@ I enjoy solving complex problems, building maintainable systems, and turning ide
 
 <br/>
 
-<!-- FEATURED PROJECTS -->
-
-## 03 / Selected projects
-
-A collection of products built around real-world problems, modern engineering practices, and meaningful user experiences.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<br/>
-
 <!-- ENGINEERING -->
 
 ## 04 / How I build
