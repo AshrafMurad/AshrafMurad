@@ -33,6 +33,7 @@ I enjoy solving complex problems, building maintainable systems, and turning ide
 
 <br/>
 
+
 <!-- CONTACT -->
 
 ## 02 / Let's connect
@@ -40,13 +41,22 @@ I enjoy solving complex problems, building maintainable systems, and turning ide
 I'm open to **Full-Stack Developer** and **Software Engineering** opportunities in Saudi Arabia, as well as open-source collaboration and interesting engineering challenges.
 
 <p align="left">
-  <a href="https://github.com/AshrafMurad">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="linkedin.com/in/ashraf-murad-dev">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <!-- Add LinkedIn, portfolio and email links here -->
+  <a href="https://wa.me/+966502794947">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+  <a href="mailto:ashrafmurad7@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://ashrafmurad.tech">
+    <img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
 </p>
 
 <br/>
+
 
 <!-- TECH STACK -->
 
