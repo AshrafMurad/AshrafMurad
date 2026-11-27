@@ -82,9 +82,6 @@ A collection of products built around real-world problems, modern engineering pr
 
 <br/>
 
-<!-- ACTIVITY -->
-
-## 05 / Development activity
 
 <div align="center">
 
