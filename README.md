@@ -1,7 +1,17 @@
 
 <!-- HEADER -->
 
-<div align="center">
+<h1 align="center">Hi, I'm Ashraf Murad.</h1>
+
+<h3 align="center">Full-Stack Developer · Software Engineer · Product Builder</h3>
+
+<p align="center">
+  I build digital products from idea to production.
+</p>
+
+<p align="center">
+  Based in Saudi Arabia · Open to opportunities
+</p>
 
 <br/>
 
@@ -9,15 +19,38 @@
 
 ## 01 / About me
 
-I'm a **Full-Stack Developer** with around 3 years of experience building web applications, business platforms, and digital products.
+<p align="left">
+I'm a <strong>Full-Stack Developer</strong> with around 3 years of experience building web applications, business platforms, and digital products.
+</p>
 
+<p align="left">
 I work across the entire development lifecycle — from designing intuitive interfaces and backend architectures to modeling databases, implementing APIs, and deploying applications to production.
+</p>
 
+<p align="left">
 I enjoy solving complex problems, building maintainable systems, and turning ideas into software people can actually use.
+</p>
+
+<br/>
+
+<!-- CONTACT -->
+
+## 02 / Let's connect
+
+I'm open to **Full-Stack Developer** and **Software Engineering** opportunities in Saudi Arabia, as well as open-source collaboration and interesting engineering challenges.
+
+<p align="left">
+  <a href="https://github.com/AshrafMurad">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <!-- Add LinkedIn, portfolio and email links here -->
+</p>
+
+<br/>
 
 <!-- TECH STACK -->
 
-## 02 / Technologies & tools
+## 03 / Technologies & tools
 
 ### Languages
 
@@ -57,32 +90,19 @@ I enjoy solving complex problems, building maintainable systems, and turning ide
 
 ## 04 / How I build
 
-<div align="center">
-
-| Engineering area       | My approach                                                       |
-| :--------------------- | :---------------------------------------------------------------- |
-| **Architecture** | Modular, maintainable, and scalable application design.           |
-| **Frontend**     | Accessible, responsive, and intuitive user experiences.           |
-| **Backend**      | Predictable APIs, clear business logic, and secure authorization. |
-| **Data**         | Structured schemas, data integrity, and efficient queries.        |
-| **Reliability**  | Validation, error handling, testing, and recovery patterns.       |
-| **Deployment**   | Containerized applications and repeatable deployment workflows.   |
+| Engineering area | My approach |
+| :--- | :--- |
+| **Architecture** | Modular, maintainable, and scalable application design. |
+| **Frontend** | Accessible, responsive, and intuitive user experiences. |
+| **Backend** | Predictable APIs, clear business logic, and secure authorization. |
+| **Data** | Structured schemas, data integrity, and efficient queries. |
+| **Reliability** | Validation, error handling, testing, and recovery patterns. |
+| **Deployment** | Containerized applications and repeatable deployment workflows. |
 
 <br/>
 
+---
 
-<div align="center">
-
-<div align="center">
-
-<br/>
-
-<!-- CONTACT -->
-
-## 06 / Let's connect
-
-I'm open to **Full-Stack Developer** and **Software Engineering** opportunities in Saudi Arabia, as well as open-source collaboration and interesting engineering challenges.
-
-<div align="center">
-
-<div align="center">
+<p align="center">
+  <sub>Always building. Always learning.</sub>
+</p>
