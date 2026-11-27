@@ -1,58 +1,130 @@
 
+<!-- HEADER -->
+
 <div align="center">
 
----
+<br/>
 
-## About
+<!-- ABOUT -->
 
-I'm a full-stack developer with around three years of experience across freelance and company projects and a bachelor's degree in Information Technology. I enjoy owning the entire development lifecycle — turning a business problem into a usable product, designing its architecture, implementing the application, and getting it ready for production.
+## 01 / About me
 
-My work spans multi-tenant SaaS, real-time applications, business workflows, and privacy-focused utilities. I care about the details users see and the engineering they never have to think about: clear interfaces, predictable APIs, secure access boundaries, and maintainable code.
+I'm a **Full-Stack Developer** with around 3 years of experience building web applications, business platforms, and digital products.
 
-## Selected work
+I work across the entire development lifecycle — from designing intuitive interfaces and backend architectures to modeling databases, implementing APIs, and deploying applications to production.
 
-| Project                                                     | Product                                                                      | Engineering focus                                                                         |
-| :---------------------------------------------------------- | :--------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- |
-| **[Waslix ↗](https://github.com/AshrafMurad/waslix)** | Customer success workspace for account health, renewals, and team workflows. | Multi-tenancy, role-based access, explainable scoring, background jobs, automated tests.  |
-| **[Relay ↗](https://github.com/AshrafMurad/relay)**   | Real-time messaging for remote teams.                                        | Socket.IO, durable message history, Redis presence, idempotent sends, reconnect recovery. |
-| **[Raak ↗](https://github.com/AshrafMurad/raak)**     | Arabic-first home-care coordination SaaS, in active development.             | Tenant isolation, REST APIs, care workflows, PostgreSQL, BullMQ, bilingual interfaces.    |
-| **[Nassaq ↗](https://github.com/AshrafMurad/nassaq)** | Open-source CSV-to-Excel utility that processes files locally.               | Web Workers, data integrity, round-trip validation, multilingual data, privacy by design. |
-| **[Etfago ↗](https://github.com/AshrafMurad/etfago)** | Collaborative agreement and commitment tracking workspace.                   | Versioned workflows, access control, structured decisions, private attachments.           |
+I enjoy solving complex problems, building maintainable systems, and turning ideas into software people can actually use.
 
-[Explore all repositories →](https://github.com/AshrafMurad?tab=repositories)
+```typescript
+const ashraf = {
+  role: "Full-Stack Developer",
+  experience: "3 years",
+  education: "B.Sc. Information Technology",
+  location: "Saudi Arabia",
 
-## Technical stack
+  coreStack: {
+    frontend: ["React", "Next.js", "TypeScript"],
+    backend: ["Node.js", "Express.js"],
+    database: ["PostgreSQL", "MongoDB", "MySQL"],
+    infrastructure: ["Docker", "Linux", "Cloudflare"]
+  },
 
-| Layer                               | Technologies                                                               |
-| :---------------------------------- | :------------------------------------------------------------------------- |
-| **Languages**                 | TypeScript · JavaScript · SQL · HTML · CSS                             |
-| **Frontend**                  | React · Next.js · Tailwind CSS · shadcn/ui · Zustand                   |
-| **Backend**                   | Node.js · Express.js · REST APIs · Socket.IO                            |
-| **Data**                      | PostgreSQL · MongoDB · MySQL · Redis · Prisma · Mongoose · Sequelize |
-| **Delivery & infrastructure** | Docker · Docker Compose · Linux · VPS · Coolify · Cloudflare          |
-| **Quality & tooling**         | Git · GitHub Actions · Vitest · Playwright · Zod                       |
-| **Localization**              | next-intl · Arabic / English · RTL / LTR                                 |
+  interests: [
+    "SaaS Architecture",
+    "System Design",
+    "Real-Time Applications",
+    "Open Source"
+  ],
 
-## Engineering approach
+  mindset: "Build things that matter."
+};
+```
 
-- **Product thinking:** Start with the problem, map the workflow, and build what users actually need.
-- **Architecture:** Keep modules focused, data models explicit, and authorization enforced at the right boundaries.
-- **Reliability:** Think through retries, duplicate operations, background processing, and failure recovery.
-- **Quality:** Use type safety, input validation, tests, and clear documentation to make changes with confidence.
-- **Delivery:** Treat deployment, environment configuration, and maintainability as part of development, not an afterthought.
+<br/>
 
-## Current focus
+<!-- TECH STACK -->
 
-Deepening my experience with system design, distributed application patterns, SaaS architecture, and open-source collaboration — while building products that solve real problems.
+## 02 / Technologies & tools
 
-## Let's connect
+### Languages
 
-I'm open to full-stack and software engineering opportunities in Saudi Arabia, as well as meaningful open-source collaboration.
+<img src="https://skillicons.dev/icons?i=ts,js,html,css&theme=dark" alt="TypeScript, JavaScript, HTML, CSS" />
 
-[GitHub profile](https://github.com/AshrafMurad) · [Repositories](https://github.com/AshrafMurad?tab=repositories)
+### Frontend Development
 
-<!-- Add your verified LinkedIn and portfolio URLs here when ready. -->
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark" alt="React, Next.js, Tailwind CSS, Vite" />
 
----
+`shadcn/ui` · `Zustand` · `React Hook Form` · `Zod` · `next-intl`
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,prisma&theme=dark" alt="Node.js, Express, Prisma" />
+
+`REST APIs` · `WebSockets` · `Socket.IO` · `Authentication` · `RBAC`
+
+### Databases & Storage
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis&theme=dark" alt="PostgreSQL, MongoDB, MySQL, Redis" />
+
+`Database Design` · `Migrations` · `Caching` · `ORMs`
+
+### DevOps & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=docker,linux,ubuntu,cloudflare,git,github,githubactions&theme=dark" alt="Docker, Linux, Ubuntu, Cloudflare, Git, GitHub, GitHub Actions" />
+
+`Coolify` · `VPS` · `Docker Compose` · `CI/CD` · `Reverse Proxies`
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=vscode,postman,npm,bash,figma&theme=dark" alt="VS Code, Postman, npm, Bash, Figma" />
+
+<br/>
+
+<!-- FEATURED PROJECTS -->
+
+## 03 / Selected projects
+
+A collection of products built around real-world problems, modern engineering practices, and meaningful user experiences.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<br/>
+
+<!-- ENGINEERING -->
+
+## 04 / How I build
+
+<div align="center">
+
+| Engineering area       | My approach                                                       |
+| :--------------------- | :---------------------------------------------------------------- |
+| **Architecture** | Modular, maintainable, and scalable application design.           |
+| **Frontend**     | Accessible, responsive, and intuitive user experiences.           |
+| **Backend**      | Predictable APIs, clear business logic, and secure authorization. |
+| **Data**         | Structured schemas, data integrity, and efficient queries.        |
+| **Reliability**  | Validation, error handling, testing, and recovery patterns.       |
+| **Deployment**   | Containerized applications and repeatable deployment workflows.   |
+
+<br/>
+
+<!-- ACTIVITY -->
+
+## 05 / Development activity
+
+<div align="center">
+
+<div align="center">
+
+<br/>
+
+<!-- CONTACT -->
+
+## 06 / Let's connect
+
+I'm open to **Full-Stack Developer** and **Software Engineering** opportunities in Saudi Arabia, as well as open-source collaboration and interesting engineering challenges.
+
+<div align="center">
 
 <div align="center">
