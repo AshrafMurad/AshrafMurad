@@ -41,7 +41,7 @@ I enjoy solving complex problems, building maintainable systems, and turning ide
 I'm open to **Full-Stack Developer** and **Software Engineering** opportunities in Saudi Arabia, as well as open-source collaboration and interesting engineering challenges.
 
 <p align="left">
-  <a href="linkedin.com/in/ashraf-murad-dev">
+  <a href="https://linkedin.com/in/ashraf-murad-dev">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://wa.me/+966502794947">
